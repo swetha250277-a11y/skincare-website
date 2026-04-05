@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GlowGuide - Skincare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>✨ GlowGuide - Skincare Assistant</h1>
+
+<div class="container">
+
+    <h3>Select Skin Type</h3>
+    <div class="skin-options">
+        <div class="option" onclick="selectSkin('oily', this)">Oily</div>
+        <div class="option" onclick="selectSkin('dry', this)">Dry</div>
+        <div class="option" onclick="selectSkin('combination', this)">Combination</div>
+    </div>
+
+    <h3>Select Skin Concern</h3>
+    <select id="concern">
+        <option value="">Select</option>
+        <option value="acne">Acne</option>
+        <option value="dull">Dullness</option>
+        <option value="sensitive">Sensitive</option>
+    </select>
+
+    <button onclick="showRoutine()">Get Routine</button>
+
+</div>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
